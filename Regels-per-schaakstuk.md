@@ -1,1 +1,1 @@
-[architectuur](https://raw.githubusercontent.com/Silbrouwer/2019-aa6-schoaken/master/Architectuur%20schaakbord.png)
+[Architectuur](https://github.com/Silbrouwer/2019-aa6-schoaken/blob/master/Architectuur%20schaakbord.png)
